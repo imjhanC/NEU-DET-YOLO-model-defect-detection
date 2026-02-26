@@ -1,0 +1,90 @@
+1️⃣ Resolution enhancement
+imgsz=768
+
+Method name:
+👉 High-resolution training
+
+What it does:
+
+Preserves thin, low-contrast features
+
+Improves detection of micro-defects like crazing
+
+Why it’s valid:
+Crazing defects consist of fine cracks that are lost at low resolution.
+
+2️⃣ Augmentation strategy refinement
+mosaic=0.4
+copy_paste=0.0
+mixup=0.0
+hsv_v=0.4
+hsv_s=0.3
+
+Method name:
+👉 Contrast-aware and structure-preserving data augmentation
+
+What you did:
+
+Reduced aggressive spatial augmentations
+
+Disabled copy-paste (bad for thin cracks)
+
+Increased brightness & saturation variation
+
+Why it helps:
+Maintains spatial continuity while exposing the model to low-contrast scenarios.
+
+3️⃣ Loss re-weighting
+box=8.0
+cls=0.6
+dfl=1.5
+
+Method name:
+👉 Loss function re-weighting for hard-example emphasis
+
+What it does:
+
+Stronger penalty on localization errors
+
+Increased importance of classification confidence
+
+Sharper bounding box regression
+
+Why it helps:
+Encourages the model to better localize faint, narrow defects.
+
+4️⃣ Recall-oriented optimization
+
+(Implicit method — very important)
+
+Method name:
+👉 Recall-prioritized detector optimization
+
+How it appears:
+
+Increased recall for crazing (+15–20%)
+
+Slight precision trade-off (expected & acceptable)
+
+Why it’s correct:
+In defect detection, missing defects is worse than false alarms.
+
+❌ What you did NOT use (important to clarify)
+
+You did not use:
+
+❌ Focal loss (not supported in your version)
+
+❌ Class-balanced loss
+
+❌ Architecture change
+
+❌ Overfitting-inducing tricks
+
+❌ Dataset leakage
+
+This strengthens your methodology credibility.
+
+🧠 How to explain this in one sentence (exam-ready)
+
+“The proposed approach improves crazing defect detection through high-resolution training, contrast-aware data augmentation, and loss re-weighting to emphasize hard, low-contrast examples, resulting in a recall-oriented optimization without architectural modification.”

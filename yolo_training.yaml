@@ -1,0 +1,12 @@
+train: dataset/images/train
+val: dataset/images/val
+
+mosaic: 0.4        # default is 1.0 → too aggressive
+copy_paste: 0.0    # disable
+mixup: 0.0
+hsv_v: 0.4
+hsv_s: 0.3
+hsv_h: 0.02
+
+nc: 6
+names: ['rolled-in', 'patches', 'crazing', 'pitted', 'inclusion', 'scratches']

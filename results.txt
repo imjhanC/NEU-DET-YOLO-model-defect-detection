@@ -1,0 +1,60 @@
+Model #1 
+Validating C:\Users\cheng\Downloads\NEU-DET\runs\detect\YOLO_MODELS\neu-det\weights\best.pt...
+Ultralytics 8.4.14  Python-3.10.0 torch-2.7.1+cu118 CUDA:0 (NVIDIA GeForce RTX 3070 Laptop GPU, 8192MiB)
+Model summary (fused): 73 layers, 3,006,818 parameters, 0 gradients, 8.1 GFLOPs
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 12/12 7.9it/s 1.5s0.1s
+                   all        360        606      0.713      0.735      0.777      0.451
+               patches         56        132      0.829      0.894      0.929      0.641
+               crazing         65        155      0.613      0.265      0.413      0.147
+             inclusion         73        196      0.664      0.847      0.826      0.428
+             scratches         65        123      0.745      0.935      0.937      0.586
+Speed: 0.1ms preprocess, 0.6ms inference, 0.0ms loss, 1.2ms postprocess per image
+
+Model #2
+Validating C:\Users\cheng\Downloads\NEU-DET\runs\detect\YOLO_MODELS\neu-det\weights\best.pt...
+Ultralytics 8.4.14  Python-3.10.0 torch-2.7.1+cu118 CUDA:0 (NVIDIA GeForce RTX 3070 Laptop GPU, 8192MiB)
+Model summary (fused): 73 layers, 3,006,818 parameters, 0 gradients, 8.1 GFLOPs
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 18/18 11.5it/s 1.6s0.1s
+                   all        360        606      0.712      0.734       0.79       0.46
+               patches         56        132      0.782      0.886       0.93      0.616
+               crazing         65        155      0.574      0.269      0.422      0.155
+             inclusion         73        196      0.683      0.847      0.869       0.47
+             scratches         65        123      0.807      0.935      0.938        0.6
+Speed: 0.1ms preprocess, 0.6ms inference, 0.0ms loss, 1.3ms postprocess per image
+
+Model #3
+Validating C:\Users\cheng\Downloads\NEU-DET\runs\detect\YOLO_MODELS\neu-det-accurate\weights\best.pt...
+Ultralytics 8.4.14  Python-3.10.0 torch-2.7.1+cu118 CUDA:0 (NVIDIA GeForce RTX 3070 Laptop GPU, 8192MiB)
+Model summary (fused): 73 layers, 11,127,906 parameters, 0 gradients, 28.4 GFLOPs
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 18/18 7.7it/s 2.3s0.1ss
+                   all        360        606      0.716      0.744      0.781      0.468
+               patches         56        132       0.79      0.864      0.926      0.639
+               crazing         65        155      0.507      0.387      0.413      0.156
+             inclusion         73        196      0.743      0.806      0.853      0.467
+             scratches         65        123      0.823      0.919      0.933      0.609
+Speed: 0.2ms preprocess, 2.4ms inference, 0.0ms loss, 1.0ms postprocess per image
+
+Model #4
+Validating C:\Users\cheng\Downloads\NEU-DET\runs\detect\YOLO_MODELS\neu-det-medium\weights\best.pt...
+Ultralytics 8.4.14  Python-3.10.0 torch-2.7.1+cu118 CUDA:0 (NVIDIA GeForce RTX 3070 Laptop GPU, 8192MiB)
+Model summary (fused): 93 layers, 25,843,234 parameters, 0 gradients, 78.7 GFLOPs
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 45/45 13.3it/s 3.4s0.1s
+                   all        360        606      0.648      0.729       0.74      0.415
+               patches         56        132      0.766      0.864      0.885       0.58
+               crazing         65        155      0.483      0.277       0.35      0.143
+             inclusion         73        196       0.69      0.832      0.841      0.436
+             scratches         65        123      0.653      0.943      0.885      0.499
+Speed: 0.2ms preprocess, 5.7ms inference, 0.0ms loss, 1.1ms postprocess per image
+
+Model #5 with  Resolution enhancement + Contrast-aware and structure-preserving data augmentation + Loss re-weighting + Recall-prioritized detector optimization
+Validating C:\Users\cheng\Downloads\NEU-DET\runs\detect\YOLO_MODELS\neu-det-crazing-tuned\weights\best.pt...
+Ultralytics 8.4.14  Python-3.10.0 torch-2.7.1+cu118 CUDA:0 (NVIDIA GeForce RTX 3070 Laptop GPU, 8192MiB)
+Model summary (fused): 73 layers, 11,127,906 parameters, 0 gradients, 28.4 GFLOPs
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 18/18 5.1it/s 3.6s0.2s
+                   all        360        606      0.736      0.758      0.779      0.448
+               patches         56        132      0.797      0.826       0.87      0.587
+               crazing         65        155      0.486      0.452      0.436      0.153
+             inclusion         73        196      0.768      0.821      0.845      0.437
+             scratches         65        123      0.893      0.935      0.963      0.613
+Speed: 0.4ms preprocess, 5.2ms inference, 0.0ms loss, 1.2ms postprocess per image
+
